@@ -159,9 +159,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "/home/volga/Dokumentumok/PROJEKTEK/VGA_KOMP_JELGENERÁTOR/kicad2/gerber/")
 		)
 	)
 	(net 0 "")
@@ -29928,6 +29928,18 @@
 				(thickness 0.1)
 			)
 			(justify left bottom)
+		)
+	)
+	(gr_text "VGA sync generator\n©Varga Balázs, 2026\n(Vargánya Művek)\nCC:BY-NC-SA 4\nDocumentation on GitHub"
+		(at 219.4 111.4 0)
+		(layer "F.SilkS")
+		(uuid "98871ca4-0e2c-4139-af25-c4b98fb9417d")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.1)
+			)
+			(justify bottom)
 		)
 	)
 	(gr_text "470Ω"
