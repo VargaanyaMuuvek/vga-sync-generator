@@ -1,11 +1,10 @@
 <!DOCTYPE html>
 <html>
-<!--Azért vettem ki a szövegtörzsben dolgokat megjegyzésbe, mert nem akarom eldönteni, hogy mi elavult, és mi nem, amíg nincs kész a következő kapcsolási rajz.-->
-<head><title>VGA szinkronizáló projekt: alkatrészlista</title><link rel="stylesheet" href="../stiilus.css" /><style>.elavult{color: #f80;}</style></head>
+<head><title>VGA szinkronizáló projekt: alkatrészlista</title><link rel="stylesheet" href="../stiilus.css" /><style>.elavult{color: #f80;} td{border: 1px solid #855; padding: 0px 10px 0px 10px;}</style></head>
 <body>
 	<p><a id="vissza" href="../index.html">VISSZALÉPÉS</a></p>
 	<p><!--Az <span class="elavult">elavult</span> jelzésű alkatrészeket további kapcsolásokban nem fogom használni. -->Felhasznált alkatrészek listája:</p>
-	<ul>
+	<table><tr><td><ul><b>1. prototípus</b> <i style="color: #777;">ellenállások nélkül</i>
 		<li>4 × LM311P (feszültségösszehasonlító)</li>
 		<li>2 × CD4052BE (analóg multiplexer)</li>
 		<li>2 × SN74HC4040N (digitális 14-bites számláló</li>
@@ -13,16 +12,16 @@
 		<li>2 × BC557 PNP tranzisztor</li>
 		<li>2 × BC183C NPN tranzisztor <!--<span class="elavult">elavult</span>--></li>
 		<li>1 × BD140-16 PNP tranzisztor <!--<span class="elavult">elavult</span>--></li>
-		<li>1 × HRS2H-S-DC5V relé; <!--<span class="elavult">elavult</span>--></li>
+		<li>1 × HRS2H-S-DC5V relé <!--<span class="elavult">elavult</span>--></li>
 		<li>1 × 1&#956F fóliakondenzátor</li>
 		<li>9 × 100nF kerámiakondenzátor</li>
 		<li>2 × 50pF kerámiakondenzátor</li>
 		<li>1 × 47nF kerámiakondenzátor; <!--<span class="elavult">elavult</span>--></li>
 		<li>1 × HC49 típusú 10MHz oszcillátorkvarc</li>
-		<li>1 × 1N4007 dióda; <!--<span class="elavult">elavult</span>--></li>
+		<li>1 × 1N4007 dióda <!--<span class="elavult">elavult</span>--></li>
 		<li>1 × 3 áramkörös 2 állású kapcsoló</li>
 		<li>2 × anya USB-C csatlakozó</li>
-		<li>2 × 3 pólusú apa 90°-os tüskesor; <!--<span class="elavult">1 elavult</span>--></li>
+		<li>2 × 3 pólusú apa 90°-os tüskesor <!--<span class="elavult">1 elavult</span>--></li>
 		<li>1 × 13 pólusú apa 90°-os tüskesor</li>
 		<li>1 × 2 pólusú apa 90°-os tüskesor <!--<span class="elavult">elavult</span>--></li>
 		<li>1 × 1 pólusú anya 90°-os tüske&quotsor&quot</li>
@@ -34,6 +33,63 @@
 		<li>5 × 16 pólusú IC aljzat</li>
 		<li>2 × 2 pólusú apa tüskesor jumper</li>
 		<li>12 × apa-apa jumper kábel</li>
-		</ul>
+		</ul></td>
+	<td><ul><b>2. prototípus</b>
+		<li>1 × RM2095S burkolat</li>
+		<li>2 × 270k ellenállás</li>
+		<li>3 × 470 ellenállás</li>
+		<li>2 × zöld LED</li>
+		<li>9 × BC557B tranzisztor</li>
+		<li>1 × sárga LED</li>
+		<li>1 × CD74HC4049 fordítókapu</li>
+		<li>4 × 1M ellenállás</li>
+		<li>2 × 220 ellenállás</li>
+		<li>1 × HC49-S 27MHz kristály</li>
+		<li>3 × 10k ellenállás</li>
+		<li>5 × 3db álló apa tüske</li>
+		<li>5 × 2db álló apa tüske</li>
+		<li>1 × 1db álló apa tüske</li>
+		<li>2 × 3db 90° anya tüske azt hiszem</li>
+		<li>2 × 39pF kerámiakondenzátor</li>
+		<li>1 × piros LED</li>
+		<li>1 × NO nyomógomb</li>
+		<li>2 × SN74HC4040N digitális számláló</li>
+		<li>9 × 100nF kerámiakondenzátor <!--Cx--></li>
+		<li>24 × 2k ellenállás</li>
+		<li>20 × 1k ellenállás</li>
+		<li>1 × 3 pólusú 3 állású billenőkapcsoló</li>
+		<li>1 × 1uF fóliakondenzátor</li>
+		<li>1 × 10nF kerámiakondenzátor</li>
+		<!-- 2. sor -->
+		<li>1 × 240 ellenállás</li>
+		<li>1 × 4,7k ellenállás</li>
+		<li>3 × 560 ellenállás</li>
+		<li>2 × 5,6k ellenállás</li>
+		<li>1 × 430 ellenállás</li>
+		<li>3 × 7,5k ellenállás</li>
+		<li>1 × 680 ellenállás</li>
+		<li>1 × 8,2k ellenállás</li>
+		<li>1 × 270 ellenállás</li>
+		<li>3 × 3k ellenállás</li>
+		<li>1 × 82 ellenállás</li>
+		<li>1 × 1,3k ellenállás</li>
+		<li>2 × 5,1k ellenállás</li>
+		<li>1 × 10 ellenállás</li>
+		<li>1 × 300 ellenállás</li>
+		<li>2 × 4,3k ellenállás</li>
+		<li>2 × 18 ellenállás</li>
+		<li>1 × 51 ellenállás</li>
+		<li>1 × 390 ellenállás</li>
+		<li>1 × 1,5k ellenállás</li>
+		<li>1 × 160 ellenállás</li>
+		<li>2 × CD4052BE analóg útválasztó</li>
+		<!-- 3. sor -->
+		<li>8 × 5k ellenállás</li>
+		<li>4 × 360k ellenállás</li>
+		<li>4 × LM311P összehasonlító</li>
+		<li>1 × 9 tüskés apa d-sub konnektor</li>
+		<li>5 × 16 tüskés IC foglalat</li>
+		<li>4 × 8 tüskés IC foglalat</li>
+	</ul></td></tr></table>
 </body>
 </html>
